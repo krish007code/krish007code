@@ -1,11 +1,17 @@
 <!-- ==================== HEADER ==================== -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A254A,100:2563EB&height=185&section=header&text=Kavyansh%20Kumar%20Baghel&fontSize=44&fontColor=FFFFFF&fontAlignY=36" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A254A,100:2563EB&amp;height=185&amp;section=header&amp;text=Kavyansh%20Kumar%20Baghel&amp;fontSize=44&amp;fontColor=FFFFFF&amp;fontAlignY=36">
+    <img width="100%" alt="Kavyansh Kumar Baghel" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:DBEAFE,100:93C5FD&amp;height=185&amp;section=header&amp;text=Kavyansh%20Kumar%20Baghel&amp;fontSize=44&amp;fontColor=102E60&amp;fontAlignY=36" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=1200&color=58A6FF&center=true&vCenter=true&repeat=true&width=750&height=55&lines=Data+Engineering+%7C+Data+Analytics;Building+End-to-End+Data+Pipelines;Analytics+Engineering+%7C+Cloud;Python+%7C+SQL+%7C+dbt+%7C+Airflow;From+Raw+Data+to+Decisions" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=26&amp;duration=2800&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=750&amp;height=55&amp;lines=Data+Engineering+%7C+Data+Analytics;Building+End-to-End+Data+Pipelines;Analytics+Engineering+%7C+Cloud;Python+%7C+SQL+%7C+dbt+%7C+Airflow;From+Raw+Data+to+Decisions">
+    <img alt="Data Engineering and Analytics" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=26&amp;duration=2800&amp;pause=1200&amp;color=1559B7&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=750&amp;height=55&amp;lines=Data+Engineering+%7C+Data+Analytics;Building+End-to-End+Data+Pipelines;Analytics+Engineering+%7C+Cloud;Python+%7C+SQL+%7C+dbt+%7C+Airflow;From+Raw+Data+to+Decisions" />
+  </picture>
 </p>
 
 <p align="center">
@@ -46,8 +52,14 @@
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img width="49%" src="https://streak-stats.demolab.com/?user=krish007code&hide_border=true&background=0D1117&ring=58A6FF&fire=38BDF8&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=58A6FF&dates=8B949E&stroke=30363D" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=krish007code&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=38BDF8&ring_color=58A6FF&custom_title=GitHub%20Statistics&card_width=495" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=krish007code&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=38BDF8&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=58A6FF&amp;sideLabels=58A6FF&amp;dates=8B949E&amp;stroke=30363D">
+    <img width="49%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=krish007code&amp;hide_border=true&amp;background=F3F8FF&amp;ring=1559B7&amp;fire=0077B6&amp;currStreakNum=102E60&amp;sideNums=102E60&amp;currStreakLabel=1559B7&amp;sideLabels=1559B7&amp;dates=475569&amp;stroke=CBDDF4" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=krish007code&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=38BDF8&amp;ring_color=58A6FF&amp;custom_title=GitHub%20Statistics&amp;card_width=495">
+    <img width="49%" alt="GitHub statistics" src="https://github-stats-extended.vercel.app/api?username=krish007code&amp;show_icons=true&amp;hide_border=true&amp;bg_color=F3F8FF&amp;title_color=1559B7&amp;text_color=243B53&amp;icon_color=0077B6&amp;ring_color=1559B7&amp;custom_title=GitHub%20Statistics&amp;card_width=495" />
+  </picture>
 </p>
 
 <!-- ==================== TECH STACK ==================== -->
@@ -55,8 +67,10 @@
 <h2 align="center">⚙️ Data Stack</h2>
 
 <p align="center">
-  <img width="100%" alt="Most used languages across my public repositories"
-    src="https://github-stats-extended.vercel.app/api/top-langs?username=krish007code&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=58A6FF&amp;text_color=8498AD&amp;card_width=820" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=krish007code&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=58A6FF&amp;text_color=8498AD&amp;card_width=820">
+    <img width="100%" alt="Most used languages across my public repositories" src="https://github-stats-extended.vercel.app/api/top-langs?username=krish007code&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=1559B7&amp;text_color=364E68&amp;card_width=820" />
+  </picture>
 </p>
 
 <p align="center">
@@ -67,7 +81,7 @@
 
 <!-- ==================== PROJECTS ==================== -->
 
-## 🚀 Selected Work
+## My work
 
 <table>
 <tr>
@@ -166,4 +180,7 @@ A local analytical warehouse transforming raw e-commerce transactions into busin
 
 <!-- ==================== FOOTER ==================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0A254A,100:2563EB&height=100&section=footer" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A254A,100:2563EB&amp;height=100&amp;section=footer">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:DBEAFE,100:93C5FD&amp;height=100&amp;section=footer" />
+</picture>
