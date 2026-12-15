@@ -32,12 +32,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/krish007code/krish007code/output/breakout-contribution-graph-dark.svg">
+      srcset="https://raw.githubusercontent.com/krish007code/krish007code/output/breakout-contribution-graph-dark.svg?v=blue-1">
     <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/krish007code/krish007code/output/breakout-contribution-graph.svg">
+      srcset="https://raw.githubusercontent.com/krish007code/krish007code/output/breakout-contribution-graph.svg?v=blue-1">
     <img width="100%"
       alt="Breakout contribution animation"
-      src="https://raw.githubusercontent.com/krish007code/krish007code/output/breakout-contribution-graph.svg">
+      src="https://raw.githubusercontent.com/krish007code/krish007code/output/breakout-contribution-graph.svg?v=blue-1">
   </picture>
 </p>
 
