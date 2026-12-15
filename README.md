@@ -33,12 +33,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/krish007code/krish007code/refs/heads/output/finding.svg" alt="A daily finding from my Seattle energy and Indian PC hardware analyses" />
-  <br />
-  <sub>Explore the data · <a href="https://github.com/krish007code/Energy-Atlas#decisions-and-findings">Energy Atlas</a> · <a href="https://github.com/krish007code/pc-market-intelligence">PC Market Intelligence</a></sub>
-</p>
-
 <!-- ==================== CONTRIBUTION GAME ==================== -->
 
 <p align="center">

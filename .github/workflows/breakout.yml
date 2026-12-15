@@ -42,7 +42,7 @@ jobs:
             -e 's/#216e39/#153EAD/g' \
             dist/breakout-contribution-graph.svg
 
-      - name: Select the desk scene and daily finding
+      - name: Select the desk scene
         env:
           TZ: Asia/Kolkata
         run: |
@@ -53,11 +53,6 @@ jobs:
             scene=day
           fi
           cp "artwork/desk-$scene.svg" dist/desk.svg
-
-          findings=(energy ram median)
-          day=$(( ( $(date +%s) + 19800 ) / 86400 ))
-          finding=${findings[day % ${#findings[@]}]}
-          cp "artwork/finding-$finding.svg" dist/finding.svg
 
       - name: Publish contribution animation
         uses: crazy-max/ghaction-github-pages@v3.1.0
