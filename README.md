@@ -33,6 +33,12 @@
   </a>
 </p>
 
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/krish007code/krish007code/refs/heads/output/finding.svg" alt="A daily finding from my Seattle energy and Indian PC hardware analyses" />
+  <br />
+  <sub>Explore the data · <a href="https://github.com/krish007code/Energy-Atlas#decisions-and-findings">Energy Atlas</a> · <a href="https://github.com/krish007code/pc-market-intelligence">PC Market Intelligence</a></sub>
+</p>
+
 <!-- ==================== CONTRIBUTION GAME ==================== -->
 
 <p align="center">
@@ -77,6 +83,14 @@
   <code>Python</code> · <code>SQL</code> · <code>Airflow</code> · <code>dbt</code> · <code>DuckDB</code> · <code>ClickHouse</code> · <code>PostgreSQL</code>
   <br />
   <code>Polars</code> · <code>MinIO</code> · <code>Docker</code> · <code>Metabase</code> · <code>Tableau</code> · <code>Excel</code>
+</p>
+
+<p align="center">
+  <a href="https://github.com/krish007code/NSE_pulse#system-architecture">
+    <img width="100%" src="./artwork/pipeline.svg" alt="NSE Pulse pipeline from daily prices through MinIO, ClickHouse and dbt to Metabase" />
+  </a>
+  <br />
+  <sub><a href="https://github.com/krish007code/NSE_pulse">NSE Pulse</a> · How my daily Airflow pipeline feeds three dashboards</sub>
 </p>
 
 <!-- ==================== PROJECTS ==================== -->
@@ -177,6 +191,10 @@ A local analytical warehouse transforming raw e-commerce transactions into busin
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/krish007code/krish007code/refs/heads/output/desk.svg" alt="My Fedora desk with a SQL terminal, a market chart and a skyline that changes with India time" />
+</p>
 
 <!-- ==================== FOOTER ==================== -->
 
