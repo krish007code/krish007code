@@ -2,15 +2,15 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A254A,100:2563EB&amp;height=185&amp;section=header&amp;text=Kavyansh%20Kumar%20Baghel&amp;fontSize=44&amp;fontColor=FFFFFF&amp;fontAlignY=36">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A254A%2C100:2563EB&amp;height=185&amp;section=header&amp;text=Kavyansh%20Kumar%20Baghel&amp;fontSize=44&amp;fontColor=FFFFFF&amp;fontAlignY=36">
     <img width="100%" alt="Kavyansh Kumar Baghel" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:DBEAFE,100:93C5FD&amp;height=185&amp;section=header&amp;text=Kavyansh%20Kumar%20Baghel&amp;fontSize=44&amp;fontColor=102E60&amp;fontAlignY=36" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=26&amp;duration=2800&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=750&amp;height=55&amp;lines=Data+Engineering+%7C+Data+Analytics;Building+End-to-End+Data+Pipelines;Analytics+Engineering+%7C+Cloud;Python+%7C+SQL+%7C+dbt+%7C+Airflow;From+Raw+Data+to+Decisions">
-    <img alt="Data Engineering and Analytics" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=26&amp;duration=2800&amp;pause=1200&amp;color=1559B7&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=750&amp;height=55&amp;lines=Data+Engineering+%7C+Data+Analytics;Building+End-to-End+Data+Pipelines;Analytics+Engineering+%7C+Cloud;Python+%7C+SQL+%7C+dbt+%7C+Airflow;From+Raw+Data+to+Decisions" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=26&amp;duration=2800&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=750&amp;height=55&amp;lines=Data+Engineering+%7C+Data+Analytics;Building+End-to-End+Data+Pipelines;Analytical+Engineering;Linux+Enthusiast;Python+%7C+SQL+%7C+dbt+%7C+Airflow;From+Raw+Data+to+Decisions">
+    <img alt="Data Engineering and Analytics" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=26&amp;duration=2800&amp;pause=1200&amp;color=1559B7&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=750&amp;height=55&amp;lines=Data+Engineering+%7C+Data+Analytics;Building+End-to-End+Data+Pipelines;Analytical+Engineering;Linux+Enthusiast;Python+%7C+SQL+%7C+dbt+%7C+Airflow;From+Raw+Data+to+Decisions" />
   </picture>
 </p>
 
@@ -181,6 +181,6 @@ A local analytical warehouse transforming raw e-commerce transactions into busin
 <!-- ==================== FOOTER ==================== -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A254A,100:2563EB&amp;height=100&amp;section=footer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0A254A%2C100:2563EB&amp;height=100&amp;section=footer">
   <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:DBEAFE,100:93C5FD&amp;height=100&amp;section=footer" />
 </picture>
