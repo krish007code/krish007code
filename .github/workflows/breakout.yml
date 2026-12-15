@@ -21,6 +21,22 @@ jobs:
           games: breakout
           hide_month_labels: false
 
+      - name: Apply blue contribution colors
+        run: |
+          sed -i \
+            -e 's/#0e4429/#0C2D6B/g' \
+            -e 's/#006d32/#1158C7/g' \
+            -e 's/#26a641/#388BFD/g' \
+            -e 's/#39d353/#79C0FF/g' \
+            dist/breakout-contribution-graph-dark.svg
+
+          sed -i \
+            -e 's/#9be9a8/#B6D7FF/g' \
+            -e 's/#40c463/#6AA9F8/g' \
+            -e 's/#30a14e/#2563EB/g' \
+            -e 's/#216e39/#153EAD/g' \
+            dist/breakout-contribution-graph.svg
+
       - name: Publish contribution animation
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
