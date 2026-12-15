@@ -32,12 +32,12 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/krish007code/krish007code/output/breakout-contribution-graph-dark.svg?v=blue-1">
+      srcset="https://raw.githubusercontent.com/krish007code/krish007code/refs/heads/output/breakout-contribution-graph-dark.svg?palette=blue">
     <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/krish007code/krish007code/output/breakout-contribution-graph.svg?v=blue-1">
+      srcset="https://raw.githubusercontent.com/krish007code/krish007code/refs/heads/output/breakout-contribution-graph.svg?palette=blue">
     <img width="100%"
-      alt="Breakout contribution animation"
-      src="https://raw.githubusercontent.com/krish007code/krish007code/output/breakout-contribution-graph.svg?v=blue-1">
+      alt="Blue Breakout contribution animation"
+      src="https://raw.githubusercontent.com/krish007code/krish007code/refs/heads/output/breakout-contribution-graph.svg?palette=blue">
   </picture>
 </p>
 
@@ -55,22 +55,15 @@
 <h2 align="center">⚙️ Data Stack</h2>
 
 <p align="center">
-  <img width="53%" align="middle" src="https://github-stats-extended.vercel.app/api/top-langs?username=krish007code&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8498AD&card_width=420" />
-  &nbsp;&nbsp;&nbsp;
-  <img width="37%" align="middle" src="https://go-skill-icons.vercel.app/api/icons?i=python,postgres,clickhouse,airflow,dbtlabs,docker,git,bash,linux,azure&theme=dark&perline=5" />
+  <img width="100%" alt="Most used languages across my public repositories"
+    src="https://github-stats-extended.vercel.app/api/top-langs?username=krish007code&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=58A6FF&amp;text_color=8498AD&amp;card_width=820" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/DuckDB-10233F?style=flat-square&logo=duckdb&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Polars-10233F?style=flat-square&logo=polars&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/MinIO-10233F?style=flat-square&logo=minio&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Metabase-10233F?style=flat-square&logo=metabase&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Tableau-10233F?style=flat-square&logo=tableau&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Excel-10233F?style=flat-square&logo=microsoftexcel&logoColor=58A6FF" />
-  <img src="https://img.shields.io/badge/Parquet-10233F?style=flat-square&logo=apacheparquet&logoColor=58A6FF" />
+  <code>Python</code> · <code>SQL</code> · <code>Airflow</code> · <code>dbt</code> · <code>DuckDB</code> · <code>ClickHouse</code> · <code>PostgreSQL</code>
+  <br />
+  <code>Polars</code> · <code>MinIO</code> · <code>Docker</code> · <code>Metabase</code> · <code>Tableau</code> · <code>Excel</code>
 </p>
-
-<br>
 
 <!-- ==================== PROJECTS ==================== -->
 
