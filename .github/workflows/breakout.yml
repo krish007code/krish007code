@@ -14,6 +14,11 @@ jobs:
     timeout-minutes: 15
 
     steps:
+      - name: Load profile artwork
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
       - name: Generate Breakout animation
         uses: abozanona/pacman-contribution-graph@70945878b1118303b37b88060fc7145e1a57d7b1
         with:
@@ -36,6 +41,23 @@ jobs:
             -e 's/#30a14e/#2563EB/g' \
             -e 's/#216e39/#153EAD/g' \
             dist/breakout-contribution-graph.svg
+
+      - name: Select the desk scene and daily finding
+        env:
+          TZ: Asia/Kolkata
+        run: |
+          # The scheduled runs fall near 05:47, 11:47, 17:47 and 23:47 IST.
+          time=$(date +%H%M)
+          scene=night
+          if (( 10#$time >= 530 && 10#$time < 1730 )); then
+            scene=day
+          fi
+          cp "artwork/desk-$scene.svg" dist/desk.svg
+
+          findings=(energy ram median)
+          day=$(( ( $(date +%s) + 19800 ) / 86400 ))
+          finding=${findings[day % ${#findings[@]}]}
+          cp "artwork/finding-$finding.svg" dist/finding.svg
 
       - name: Publish contribution animation
         uses: crazy-max/ghaction-github-pages@v3.1.0
